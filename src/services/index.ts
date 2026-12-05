@@ -1,0 +1,1 @@
+export { authService, type LoginResult } from './authService';
